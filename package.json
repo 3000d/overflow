@@ -13,7 +13,7 @@
     "tokens": "style-dictionary build -c style-dictionary.config.json"
   },
   "dependencies": {
-    "astro": "^5.16.5",
+    "astro": "^7.5.4",
     "hydra-synth": "^1.4.0",
     "textmode.js": "^0.10.0"
   },
