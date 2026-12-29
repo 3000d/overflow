@@ -1,6 +1,7 @@
 import { glob } from 'astro/loaders';
-import { defineCollection, reference, z } from 'astro:content';
+import { defineCollection, reference } from 'astro:content';
 import { toDate } from 'date-fns-tz';
+import { z } from 'astro/zod'
 
 const events = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/events' }),
