@@ -1,4 +1,4 @@
-@use 'vars';
+@use './_vars.scss' as vars;
 
 @mixin tablet {
   @media (min-width: #{vars.$breakpoint-tablet}) {
