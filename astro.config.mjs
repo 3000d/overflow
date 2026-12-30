@@ -10,6 +10,7 @@ export default defineConfig({
         fallback: {en: 'fr'},
         routing: {
             prefixDefaultLocale: true,
+            redirectToDefaultLocale: true,
             fallbackType: 'rewrite'
         }
     },
