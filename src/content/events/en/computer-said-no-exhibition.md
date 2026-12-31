@@ -44,7 +44,7 @@ Who's still allowed to say No ?
 
 ### [Clemens Schöll](/en/artists/clemens-scholl) (DE) • _tbd_
 
-### [Loïs Soleil](/en/artrists/lois-soleil) (FR/BE) • AI Love Bots, 2026 (wip)
+### [Loïs Soleil](/en/artists/lois-soleil) (FR/BE) • AI Love Bots, 2026 (wip)
 
 ### [Marcel Top](/en/artists/marcel-top) (BE/GB) • Poison Data, Kill Algoritms, 2025
 
