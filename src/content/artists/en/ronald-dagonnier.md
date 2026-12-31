@@ -2,6 +2,7 @@
 name: Ronald Dagonnier
 events: 
   - en/robotino-a
+  - en/computer-said-no
 cover: '../covers/ronald-dagonnier.jpg'
 links:
   - label: Website
