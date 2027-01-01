@@ -115,8 +115,8 @@ const { above, title, below, bg, href, lg, sectionTitle, showHydraBanner } =
 
 <section class:list={['hero', { 'is-large': lg }]}>
   {
-    bg && !showHydraBanner && (
-      <slot name="bg">
+    bg && (
+      <>
         <picture class="hero--cover">
           {href ? (
             <a href={href}>
@@ -126,7 +126,7 @@ const { above, title, below, bg, href, lg, sectionTitle, showHydraBanner } =
             <Image src={bg} format="avif" alt="" width="1000" />
           )}
         </picture>
-      </slot>
+      </>
     )
   }
 

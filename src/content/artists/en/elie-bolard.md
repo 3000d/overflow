@@ -2,6 +2,7 @@
 name: Élie Bolard
 events: 
   - en/computer-said-no
+  - en/draw
 cover: ''
 links:
   - label: Instagram
