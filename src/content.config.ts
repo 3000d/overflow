@@ -1,9 +1,10 @@
-import { glob } from 'astro/loaders';
-import { defineCollection, reference, z } from 'astro:content';
-import { toDate } from 'date-fns-tz';
+import { glob } from "astro/loaders";
+import { defineCollection, reference } from "astro:content";
+import { toDate } from "date-fns-tz";
+import { z } from "astro/zod";
 
 const events = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/events' }),
+  loader: glob({ pattern: "**/*.md", base: "./src/content/events" }),
   schema: ({ image }) =>
     z.object({
       title: z.string(),
@@ -11,12 +12,12 @@ const events = defineCollection({
       cycle: z.string().optional(),
       artists: z.array(z.string()).optional(),
       endDate: z.date().transform((date) => {
-        const floatingDateStr = date.toISOString().replace('Z', '');
-        return toDate(floatingDateStr, { timeZone: 'Europe/Brussels' });
+        const floatingDateStr = date.toISOString().replace("Z", "");
+        return toDate(floatingDateStr, { timeZone: "Europe/Brussels" });
       }),
       startDate: z.date().transform((date) => {
-        const floatingDateStr = date.toISOString().replace('Z', '');
-        return toDate(floatingDateStr, { timeZone: 'Europe/Brussels' });
+        const floatingDateStr = date.toISOString().replace("Z", "");
+        return toDate(floatingDateStr, { timeZone: "Europe/Brussels" });
       }),
       schedule: z.string().optional(),
       recurring: z.string().optional(),
@@ -28,13 +29,13 @@ const events = defineCollection({
       embedTicketForm: z.boolean().optional(),
       featured: z.boolean().optional(),
       featureCover: image().optional(),
-      programme: z.array(reference('events')).optional(),
+      programme: z.array(reference("events")).optional(),
       programmeIntro: z.string().optional(),
     }),
 });
 
 const artists = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/artists' }),
+  loader: glob({ pattern: "**/*.md", base: "./src/content/artists" }),
   schema: ({ image }) =>
     z.object({
       name: z.string(),
@@ -43,12 +44,12 @@ const artists = defineCollection({
       links: z
         .array(z.object({ url: z.string().url(), label: z.string() }))
         .optional(),
-      events: z.array(reference('events')),
+      events: z.array(reference("events")),
     }),
 });
 
 const articles = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
+  loader: glob({ pattern: "**/*.md", base: "./src/content/articles" }),
   schema: ({ image }) =>
     z.object({
       title: z.string(),
